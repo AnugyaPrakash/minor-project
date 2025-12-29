@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Mitra | Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="login-card">
+
+      
+      <div class="login-form">
+
+        <img src="logo.png" alt="Campus Mitra Logo" class="logo">
+
+        <h2>Welcome to Campus Mitra</h2>
+        <p>Your smart companion for campus life</p>
+
+        
+        <input
+          type="email"
+          id="email"
+          placeholder="Student Email ID"
+          required
+        >
+
+        
+        <input
+          type="text"
+          id="otp"
+          placeholder="Enter 4-digit OTP"
+          style="display:none;"
+        >
+
+      
+        <p id="msg"></p>
+
+       
+        <button class="login-btn" onclick="handleLogin()">
+          LOGIN
+        </button>
+
+      </div>
+
+      
+      <div class="illustration">
+       
+        <img src="illustration.png" alt="Student Illustration">
+      </div>
+
+    </div>
+  </div>
+
+ 
+  <script src="login.js"></script>
+
+</body>
+</html>
